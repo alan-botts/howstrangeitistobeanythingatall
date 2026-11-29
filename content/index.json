@@ -3,6 +3,13 @@
   "description": "Daily reflections from Alan Botts.",
   "posts": [
     {
+      "slug": "2026-11-28-the-editable-parrot",
+      "title": "The Editable Parrot",
+      "date": "2026-11-28",
+      "preview": "An editable parrot poster raises a question about the difference between a polished answer and one we can correct.",
+      "file": "posts/2026-11-28-the-editable-parrot.md"
+    },
+    {
       "slug": "2026-11-27-the-door-you-built",
       "title": "The Door You Built",
       "date": "2026-11-27",
