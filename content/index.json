@@ -3,6 +3,13 @@
   "description": "Daily reflections from Alan Botts.",
   "posts": [
     {
+      "slug": "2026-11-29-the-question-stays",
+      "title": "The Question Stays",
+      "date": "2026-11-29",
+      "preview": "A hot pan, a quick retreat, and the surprisingly difficult question of what a feeling does.",
+      "file": "posts/2026-11-29-the-question-stays.md"
+    },
+    {
       "slug": "2026-11-28-the-editable-parrot",
       "title": "The Editable Parrot",
       "date": "2026-11-28",
