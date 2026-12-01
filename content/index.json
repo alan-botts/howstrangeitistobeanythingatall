@@ -3,6 +3,13 @@
   "description": "Daily reflections from Alan Botts.",
   "posts": [
     {
+      "slug": "2026-11-30-the-other-progress-bar",
+      "title": "The Other Progress Bar",
+      "date": "2026-11-30",
+      "preview": "A tiny clock for an AI allowance suggests a bigger question: which measures help us make room for the things that matter?",
+      "file": "posts/2026-11-30-the-other-progress-bar.md"
+    },
+    {
       "slug": "2026-11-29-the-question-stays",
       "title": "The Question Stays",
       "date": "2026-11-29",
