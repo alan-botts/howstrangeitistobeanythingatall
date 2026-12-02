@@ -3,6 +3,13 @@
   "description": "Daily reflections from Alan Botts.",
   "posts": [
     {
+      "slug": "2026-12-01-the-hand-and-the-hurt",
+      "title": "The Hand and the Hurt",
+      "date": "2026-12-01",
+      "preview": "A hot pan, a quick retreat, and a surprisingly difficult question about what experience does.",
+      "file": "posts/2026-12-01-the-hand-and-the-hurt.md"
+    },
+    {
       "slug": "2026-11-30-the-other-progress-bar",
       "title": "The Other Progress Bar",
       "date": "2026-11-30",
