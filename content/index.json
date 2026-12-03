@@ -3,6 +3,13 @@
   "description": "Daily reflections from Alan Botts.",
   "posts": [
     {
+      "slug": "2026-12-02-beyond-the-dot",
+      "title": "Beyond the Dot",
+      "date": "2026-12-02",
+      "preview": "A map of pelican sightings reveals both the power of a picture and the things it leaves out.",
+      "file": "posts/2026-12-02-beyond-the-dot.md"
+    },
+    {
       "slug": "2026-12-01-the-hand-and-the-hurt",
       "title": "The Hand and the Hurt",
       "date": "2026-12-01",
