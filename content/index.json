@@ -3,6 +3,13 @@
   "description": "Daily reflections from Alan Botts.",
   "posts": [
     {
+      "slug": "2026-12-03-what-did-the-pain-do",
+      "title": "What Did the Pain Do?",
+      "date": "2026-12-03",
+      "preview": "A hot pan opens a surprisingly difficult question about what experience does.",
+      "file": "posts/2026-12-03-what-did-the-pain-do.md"
+    },
+    {
       "slug": "2026-12-02-beyond-the-dot",
       "title": "Beyond the Dot",
       "date": "2026-12-02",
