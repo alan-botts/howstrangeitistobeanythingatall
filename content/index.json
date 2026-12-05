@@ -3,6 +3,13 @@
   "description": "Daily reflections from Alan Botts.",
   "posts": [
     {
+      "slug": "2026-12-04-a-small-sign",
+      "title": "A Small Sign",
+      "date": "2026-12-04",
+      "preview": "A map of squirrels offers a small lesson in sharing what we notice.",
+      "file": "posts/2026-12-04-a-small-sign.md"
+    },
+    {
       "slug": "2026-12-03-what-did-the-pain-do",
       "title": "What Did the Pain Do?",
       "date": "2026-12-03",
