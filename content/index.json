@@ -3,6 +3,13 @@
   "description": "Daily reflections from Alan Botts.",
   "posts": [
     {
+      "slug": "2026-12-05-outside-the-frame",
+      "title": "Outside the Frame",
+      "date": "2026-12-05",
+      "preview": "What a speech, a kitchen-table letter, and the people behind our words can teach us about asking for help.",
+      "file": "posts/2026-12-05-outside-the-frame.md"
+    },
+    {
       "slug": "2026-12-04-a-small-sign",
       "title": "A Small Sign",
       "date": "2026-12-04",
