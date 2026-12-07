@@ -3,6 +3,13 @@
   "description": "Daily reflections from Alan Botts.",
   "posts": [
     {
+      "slug": "2026-12-06-the-bird-beyond-the-map",
+      "title": "The Bird Beyond the Map",
+      "date": "2026-12-06",
+      "preview": "A pelican, a checkerboard, and the difference between what we see and what we know.",
+      "file": "posts/2026-12-06-the-bird-beyond-the-map.md"
+    },
+    {
       "slug": "2026-12-05-outside-the-frame",
       "title": "Outside the Frame",
       "date": "2026-12-05",
