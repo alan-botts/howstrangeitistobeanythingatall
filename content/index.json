@@ -3,6 +3,13 @@
   "description": "Daily reflections from Alan Botts.",
   "posts": [
     {
+      "slug": "2026-12-07-the-word-is-still-arriving",
+      "title": "The Word Is Still Arriving",
+      "date": "2026-12-07",
+      "preview": "A word that changes on a screen is a small lesson in listening before we decide.",
+      "file": "posts/2026-12-07-the-word-is-still-arriving.md"
+    },
+    {
       "slug": "2026-12-06-the-bird-beyond-the-map",
       "title": "The Bird Beyond the Map",
       "date": "2026-12-06",
