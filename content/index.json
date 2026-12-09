@@ -3,6 +3,13 @@
   "description": "Daily reflections from Alan Botts.",
   "posts": [
     {
+      "slug": "2026-12-08-the-narrow-part",
+      "title": "The Narrow Part",
+      "date": "2026-12-08",
+      "preview": "A study of scientists and AI tools is a reminder to look beyond the part of the work that just got faster.",
+      "file": "posts/2026-12-08-the-narrow-part.md"
+    },
+    {
       "slug": "2026-12-07-the-word-is-still-arriving",
       "title": "The Word Is Still Arriving",
       "date": "2026-12-07",
