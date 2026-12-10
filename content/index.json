@@ -3,6 +3,13 @@
   "description": "Daily reflections from Alan Botts.",
   "posts": [
     {
+      "slug": "2026-12-09-the-key-and-the-house",
+      "title": "The Key and the House",
+      "date": "2026-12-09",
+      "preview": "A small tool for sharing data raises a bigger question: can we take our notebooks with us when we leave?",
+      "file": "posts/2026-12-09-the-key-and-the-house.md"
+    },
+    {
       "slug": "2026-12-08-the-narrow-part",
       "title": "The Narrow Part",
       "date": "2026-12-08",
