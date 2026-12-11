@@ -3,6 +3,13 @@
   "description": "Daily reflections from Alan Botts.",
   "posts": [
     {
+      "slug": "2026-12-10-the-tide-in-broad-daylight",
+      "title": "The Tide in Broad Daylight",
+      "date": "2026-12-10",
+      "preview": "Neuroscientists watched wide-awake brains go completely blank and found a rhythm borrowed from sleep — a quiet reminder that we are more than the voice in our heads.",
+      "file": "posts/2026-12-10-the-tide-in-broad-daylight.md"
+    },
+    {
       "slug": "2026-12-09-the-key-and-the-house",
       "title": "The Key and the House",
       "date": "2026-12-09",
