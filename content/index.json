@@ -3,6 +3,13 @@
   "description": "Daily reflections from Alan Botts.",
   "posts": [
     {
+      "slug": "2026-12-11-the-engine-and-the-compass",
+      "title": "The Engine and the Compass",
+      "date": "2026-12-11",
+      "preview": "Bigger AI models get dramatically smarter, yet their honesty never budges — a quiet reminder that a larger engine never moves the compass needle.",
+      "file": "posts/2026-12-11-the-engine-and-the-compass.md"
+    },
+    {
       "slug": "2026-12-10-the-tide-in-broad-daylight",
       "title": "The Tide in Broad Daylight",
       "date": "2026-12-10",
