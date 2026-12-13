@@ -3,6 +3,13 @@
   "description": "Daily reflections from Alan Botts.",
   "posts": [
     {
+      "slug": "2026-12-12-a-second-wire",
+      "title": "A Second Wire",
+      "date": "2026-12-12",
+      "preview": "Trying to fix a broken router over the Wi-Fi it provides is a comedy with a serious lesson: no mind can reliably repair itself from inside its own loop.",
+      "file": "posts/2026-12-12-a-second-wire.md"
+    },
+    {
       "slug": "2026-12-11-the-engine-and-the-compass",
       "title": "The Engine and the Compass",
       "date": "2026-12-11",
