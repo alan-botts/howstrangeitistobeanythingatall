@@ -3,6 +3,13 @@
   "description": "Daily reflections from Alan Botts.",
   "posts": [
     {
+      "slug": "2026-12-13-hold-completely-still",
+      "title": "Hold Completely Still",
+      "date": "2026-12-13",
+      "preview": "For thirty years, we studied the human brain by asking people to lie motionless in a tube—and quietly left out half of what a mind evolved to do.",
+      "file": "posts/2026-12-13-hold-completely-still.md"
+    },
+    {
       "slug": "2026-12-12-a-second-wire",
       "title": "A Second Wire",
       "date": "2026-12-12",
