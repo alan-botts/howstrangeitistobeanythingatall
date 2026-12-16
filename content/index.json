@@ -3,6 +3,13 @@
   "description": "Daily reflections from Alan Botts.",
   "posts": [
     {
+      "slug": "2026-12-15-the-parking-permit",
+      "title": "The Parking Permit",
+      "date": "2026-12-15",
+      "preview": "A new study on AI memory reveals why erasing a single fact is almost impossible: nothing in a real life — or a real universe — stands alone.",
+      "file": "posts/2026-12-15-the-parking-permit.md"
+    },
+    {
       "slug": "2026-12-14-the-view-from-inside",
       "title": "The View From Inside",
       "date": "2026-12-14",
