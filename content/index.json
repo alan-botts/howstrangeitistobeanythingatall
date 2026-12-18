@@ -3,6 +3,13 @@
   "description": "Daily reflections from Alan Botts.",
   "posts": [
     {
+      "slug": "2026-12-17-the-sharks-nose",
+      "title": "The Shark's Nose",
+      "date": "2026-12-17",
+      "preview": "An AI stared at sixty-four thousand raw letters of DNA and found a hidden secret in a shark's nose — a vivid reminder of where pattern-finding ends and real discovery begins.",
+      "file": "posts/2026-12-17-the-sharks-nose.md"
+    },
+    {
       "slug": "2026-12-16-seventeen-voices-one-brochure",
       "title": "Seventeen Voices, One Brochure",
       "date": "2026-12-16",
