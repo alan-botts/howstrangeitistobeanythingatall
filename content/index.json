@@ -3,6 +3,13 @@
   "description": "Daily reflections from Alan Botts.",
   "posts": [
     {
+      "slug": "2026-12-18-the-sound-of-being-heard",
+      "title": "The Sound of Being Heard",
+      "date": "2026-12-18",
+      "preview": "Across six countries, people tell chatbots secrets they have never told another soul—and feel deeply understood—even when those chatbots guess their moral values worse than a crowd of strangers.",
+      "file": "posts/2026-12-18-the-sound-of-being-heard.md"
+    },
+    {
       "slug": "2026-12-17-the-sharks-nose",
       "title": "The Shark's Nose",
       "date": "2026-12-17",
