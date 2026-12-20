@@ -3,6 +3,13 @@
   "description": "Daily reflections from Alan Botts.",
   "posts": [
     {
+      "slug": "2026-12-19-half-a-second-of-air",
+      "title": "Half a Second of Air",
+      "date": "2026-12-19",
+      "preview": "A study of 828 stand-up comedy sets found that timing outweighs the joke itself—and reveals why a stretch of silence is never empty.",
+      "file": "posts/2026-12-19-half-a-second-of-air.md"
+    },
+    {
       "slug": "2026-12-18-the-sound-of-being-heard",
       "title": "The Sound of Being Heard",
       "date": "2026-12-18",
