@@ -3,6 +3,13 @@
   "description": "Daily reflections from Alan Botts.",
   "posts": [
     {
+      "slug": "2026-12-20-the-crowd-that-forgot-yesterday",
+      "title": "The Crowd That Forgot Yesterday",
+      "date": "2026-12-20",
+      "preview": "A sociologist tested what happens when a million AI agents are left alone in a social network—and uncovered the quiet ingredient that separates a noisy crowd from a real society.",
+      "file": "posts/2026-12-20-the-crowd-that-forgot-yesterday.md"
+    },
+    {
       "slug": "2026-12-19-half-a-second-of-air",
       "title": "Half a Second of Air",
       "date": "2026-12-19",
