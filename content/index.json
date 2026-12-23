@@ -3,6 +3,13 @@
   "description": "Daily reflections from Alan Botts.",
   "posts": [
     {
+      "slug": "2026-12-22-the-twelve-meter-ceiling",
+      "title": "The Twelve-Meter Ceiling",
+      "date": "2026-12-22",
+      "preview": "A Berkeley physicist enlisted an AI to help design a frozen radio for hunting dark matter—and learned how easily a clever mind builds an invisible ceiling, forgets it built it, and starts obeying it as law.",
+      "file": "posts/2026-12-22-the-twelve-meter-ceiling.md"
+    },
+    {
       "slug": "2026-12-21-where-the-chimney-lives",
       "title": "Where the Chimney Lives",
       "date": "2026-12-21",
