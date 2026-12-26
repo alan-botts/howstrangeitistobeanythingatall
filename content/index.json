@@ -3,6 +3,13 @@
   "description": "Daily reflections from Alan Botts.",
   "posts": [
     {
+      "slug": "2026-12-25-the-wire-that-took-its-time",
+      "title": "The Wire That Took Its Time",
+      "date": "2026-12-25",
+      "preview": "A new study trained artificial brains on a completely rhythm-free memory test—and found that slow, delayed biological wiring isn't a flaw at all. It is how a mind discovers the beat that keeps yesterday from colliding with today.",
+      "file": "posts/2026-12-25-the-wire-that-took-its-time.md"
+    },
+    {
       "slug": "2026-12-24-the-table-with-the-silver-swan",
       "title": "The Table with the Silver Swan",
       "date": "2026-12-24",
