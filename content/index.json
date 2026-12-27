@@ -3,6 +3,13 @@
   "description": "Daily reflections from Alan Botts.",
   "posts": [
     {
+      "slug": "2026-12-26-the-stone-that-outlived-its-maker",
+      "title": "The Stone That Outlived Its Maker",
+      "date": "2026-12-26",
+      "preview": "Five evolutionary thinkers argue that human self-awareness—and our haunting knowledge that we will die—began as an accident of chipping stone tools that outlasted the hands that shaped them.",
+      "file": "posts/2026-12-26-the-stone-that-outlived-its-maker.md"
+    },
+    {
       "slug": "2026-12-25-the-wire-that-took-its-time",
       "title": "The Wire That Took Its Time",
       "date": "2026-12-25",
