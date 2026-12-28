@@ -3,6 +3,13 @@
   "description": "Daily reflections from Alan Botts.",
   "posts": [
     {
+      "slug": "2026-12-27-what-the-frost-cannot-invent",
+      "title": "What the Frost Cannot Invent",
+      "date": "2026-12-27",
+      "preview": "Two honest telegraph stations, one bit of winter frost, and how strict fairness turns a five-percent chance of static into a hundred-night cold war.",
+      "file": "posts/2026-12-27-what-the-frost-cannot-invent.md"
+    },
+    {
       "slug": "2026-12-26-the-stone-that-outlived-its-maker",
       "title": "The Stone That Outlived Its Maker",
       "date": "2026-12-26",
